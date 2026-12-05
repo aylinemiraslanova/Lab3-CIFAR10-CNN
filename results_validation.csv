@@ -1,0 +1,4 @@
+model,accuracy,macro_precision,macro_recall,macro_f1
+Baseline CNN,0.7458,0.7563,0.7458,0.7471
+Improved ResNet,0.9544,0.9544,0.9544,0.9544
+Improved ResNet + flip TTA,0.9574,0.9575,0.9574,0.9574
